@@ -1,0 +1,306 @@
+Вс¦Sun¦Dom¦So¦Dim
+Вт¦Tue¦Mar¦Di¦Mar
+Вы¦Ex¦Sa¦Au¦Qu
+Пн¦Mon¦Lun¦Mo¦Lun
+Пт¦Fri¦Vie¦Fr¦Ven
+Сб¦Sat¦Sáb¦Sa¦Sam
+Ср¦Wed¦Mié¦Mi¦Mer
+Чт¦Thu¦Jue¦Do¦Jeu
+Вкл¦On¦Act.¦An¦Oui
+Имя¦Name¦Nombre¦Name¦Nom
+Май¦May¦Mayo¦Mai¦Mai
+ОЗУ¦RAM¦RAM¦RAM¦RAM
+авг¦Aug¦ago¦Aug¦août
+апр¦Apr¦abr¦Apr¦avr
+дек¦Dec¦dic¦Dez¦déc
+игр¦play¦jug.¦Spiele¦jeux
+июл¦Jul¦jul¦Jul¦juil
+июн¦Jun¦jun¦Jun¦juin
+мар¦Mar¦mar¦Mär¦mars
+мая¦May¦may¦Mai¦mai
+ноя¦Nov¦nov¦Nov¦nov
+окт¦Oct¦oct¦Okt¦oct
+сен¦Sep¦sep¦Sep¦sept
+фев¦Feb¦feb¦Feb¦fév
+янв¦Jan¦ene¦Jan¦janv
+ из ¦ of ¦ de ¦ von ¦ sur 
+ с\n¦ s\n¦ s\n¦ s\n¦ s\n
+Выкл¦Off¦Desact.¦Aus¦Non
+Звук¦Sound¦Sonido¦Ton¦Son
+Июль¦July¦Julio¦Juli¦Juillet
+Июнь¦June¦Junio¦Juni¦Juin
+Март¦March¦Marzo¦März¦Mars
+Обои¦Wallpaper¦Fondo¦Hintergrund¦Fond
+Овал¦Oval¦Óvalo¦Oval¦Ovale
+Окна¦Windows¦Ventanas¦Fenster¦Fenêtres
+Окно¦Window¦Ventana¦Fenster¦Fenêtre
+Пуск¦Start¦Inicio¦Start¦Démarrer
+Стоп¦Stop¦Parar¦Stopp¦Stop
+Стр ¦Pg ¦Pág ¦Seite ¦Page 
+Счёт¦Score¦Puntos¦Punkte¦Score
+Тема¦Theme¦Tema¦Design¦Thème
+Ходы¦Moves¦Mov.¦Züge¦Coups
+Часы¦Clock¦Reloj¦Uhr¦Horloge
+ МБ\n¦ MB\n¦ MB\n¦ MB\n¦ Mo\n
+Войти¦Sign in¦Entrar¦Anmelden¦Connexion
+Выйти¦Log out¦Salir¦Abmelden¦Quitter
+Гамма¦Gamma¦Gamma¦Gamma¦Gamma
+Далее¦Next¦Siguiente¦Weiter¦Suivant
+Домой¦Home¦Inicio¦Start¦Accueil
+Доски¦Planks¦Tablas¦Bretter¦Planches
+Земля¦Dirt¦Tierra¦Erde¦Terre
+Кисть¦Brush¦Pincel¦Pinsel¦Pinceau
+Комп.¦CPU¦PC¦PC¦PC
+Копия¦Copy¦Copia¦Kopie¦Copie
+Линии¦Lines¦Líneas¦Linien¦Lignes
+Линия¦Line¦Línea¦Linie¦Ligne
+Ничья¦Draw¦Empate¦Remis¦Nul
+Новый¦New¦Nuevo¦Neu¦Nouveau
+ОЗУ: ¦RAM: ¦RAM: ¦RAM: ¦RAM : 
+Отпр.¦Send¦Enviar¦Senden¦Envoyer
+Пауза¦Pause¦Pausa¦Pause¦Pause
+Поиск¦Search¦Buscar¦Suche¦Chercher
+Рамка¦Frame¦Marco¦Rahmen¦Cadre
+Сапёр¦Minesweeper¦Buscaminas¦Minesweeper¦Démineur
+Сброс¦Reset¦Reiniciar¦Zurücksetzen¦Réinit.
+Старт¦Start¦Iniciar¦Start¦Démarrer
+Счёт:¦Score:¦Puntos:¦Punkte:¦Score :
+Трава¦Grass¦Hierba¦Gras¦Herbe
+Уголь¦Coal¦Carbón¦Kohle¦Charbon
+Файлы¦Files¦Archivos¦Dateien¦Fichiers
+симв.¦chars¦carac.¦Zeich.¦car.
++1 мин¦+1 min¦+1 min¦+1 Min¦+1 min
++5 мин¦+5 min¦+5 min¦+5 Min¦+5 min
+Ёлочка¦Spruce¦Abeto¦Fichte¦Sapin
+Август¦August¦Agosto¦August¦Août
+Апрель¦April¦Abril¦April¦Avril
+Бедрок¦Bedrock¦Lecho¦Grundgestein¦Bedrock
+Версия¦Version¦Versión¦Version¦Version
+Дерево¦Wood¦Madera¦Holz¦Bois
+Змейка¦Snake¦Serpiente¦Schlange¦Serpent
+Камень¦Stone¦Piedra¦Stein¦Pierre
+Ластик¦Eraser¦Borrador¦Radierer¦Gomme
+Листва¦Leaves¦Hojas¦Laub¦Feuilles
+Ничьи:¦Draws:¦Empates:¦Remis:¦Nuls :
+Ноябрь¦November¦Noviembre¦November¦Novembre
+Память¦Memory¦Memoria¦Memory¦Mémoire
+Пароль¦Password¦Contraseña¦Passwort¦Mot de passe
+Поиск:¦Search:¦Buscar:¦Suche:¦Recherche :
+Таймер¦Timer¦Temporizador¦Timer¦Minuteur
+Тетрис¦Tetris¦Tetris¦Tetris¦Tetris
+Тёмная¦Dark¦Oscuro¦Dunkel¦Sombre
+Тёмное¦Dark¦Oscuro¦Dunkel¦Sombre
+Экран:¦Screen:¦Pantalla:¦Bildschirm:¦Écran :
+Январь¦January¦Enero¦Januar¦Janvier
+сейчас¦now¦ahora¦jetzt¦maint.
+  <- вы¦  <- you¦  <- tú¦  <- du¦  <- vous
+ слов, ¦ words, ¦ palabras, ¦ Wörter, ¦ mots, 
++10 мин¦+10 min¦+10 min¦+10 Min¦+10 min
+Блокнот¦Notepad¦Bloc de notas¦Editor¦Bloc-notes
+Браузер¦Browser¦Navegador¦Browser¦Navigateur
+Включён¦Enabled¦Activado¦Ein¦Activé
+Выйти: ¦Log out: ¦Salir: ¦Abmelden: ¦Quitter : 
+Декабрь¦December¦Diciembre¦Dezember¦Décembre
+Добыто:¦Mined:¦Minado:¦Abgebaut:¦Miné :
+Заливка¦Fill¦Relleno¦Füllen¦Remplir
+Монитор¦Monitor¦Monitor¦Monitor¦Moniteur
+Октябрь¦October¦Octubre¦Oktober¦Octobre
+Открыть¦Open¦Abrir¦Öffnen¦Ouvrir
+Память:¦Memory:¦Memoria:¦Speicher:¦Mémoire :
+Пианино¦Piano¦Piano¦Klavier¦Piano
+Пипетка¦Picker¦Cuentagotas¦Pipette¦Pipette
+Победа!¦Victory!¦¡Victoria!¦Sieg!¦Victoire !
+Победы:¦Wins:¦Victorias:¦Siege:¦Victoires :
+Пораж.:¦Losses:¦Derrotas:¦Niederl.:¦Défaites :
+Рекорд:¦Best:¦Récord:¦Rekord:¦Record :
+Светлая¦Light¦Claro¦Hell¦Clair
+Светлое¦Light¦Claro¦Hell¦Clair
+Сегодня¦Today¦Hoy¦Heute¦Aujourd'hui
+Сейчас ¦Now ¦Ahora ¦Jetzt ¦Maint. 
+Система¦System¦Sistema¦System¦Système
+Удалить¦Delete¦Eliminar¦Löschen¦Supprimer
+Уровень¦Level¦Nivel¦Level¦Niveau
+Февраль¦February¦Febrero¦Februar¦Février
+Яркость¦Brightness¦Brillo¦Helligkeit¦Luminosité
+рекорд ¦best ¦récord ¦Rekord ¦record 
+ симв.\n¦ chars\n¦ carac.\n¦ Zeich.\n¦ car.\n
+ строк, ¦ lines, ¦ líneas, ¦ Zeilen, ¦ lignes, 
+P: пауза¦P: pause¦P: pausa¦P: Pause¦P : pause
+Арканоид¦Breakout¦Arkanoid¦Breakout¦Casse-briques
+Выключен¦Disabled¦Desactivado¦Aus¦Désactivé
+Крестики¦Tic-Tac¦3 en raya¦Tic-Tac¦Morpion
+Недавние¦Recent¦Recientes¦Zuletzt¦Récents
+Отменить¦Undo¦Deshacer¦Rückgängig¦Annuler
+Очистить¦Clear¦Borrar¦Leeren¦Effacer
+Показать¦Show¦Mostrar¦Zeigen¦Afficher
+Свернуть¦Minimize¦Minimizar¦Minimieren¦Réduire
+Сегодня ¦Today ¦Hoy ¦Heute ¦Aujourd'hui 
+Сентябрь¦September¦Septiembre¦September¦Septembre
+Символов¦Characters¦Caracteres¦Zeichen¦Caractères
+Терминал¦Terminal¦Terminal¦Terminal¦Terminal
+Уровень ¦Level ¦Nivel ¦Level ¦Niveau 
+удалён\n¦deleted\n¦eliminado\n¦gelöscht\n¦supprimé\n
+ файлов\n¦ files\n¦ archivos\n¦ Dateien\n¦ fichiers\n
+P - пауза¦P - pause¦P - pausa¦P - Pause¦P - pause
+\n  ОЗУ: ¦\n  RAM: ¦\n  RAM: ¦\n  RAM: ¦\n  RAM : 
+Громкость¦Volume¦Volumen¦Lautstärke¦Volume
+Диспетчер¦Manager¦Gestor¦Manager¦Gestion.
+Завершить¦End task¦Finalizar¦Beenden¦Terminer
+Календарь¦Calendar¦Calendario¦Kalender¦Calendrier
+Крафт (C)¦Craft (C)¦Craft (C)¦Craft (C)¦Craft (C)
+Настройки¦Settings¦Ajustes¦Einstellungen¦Réglages
+Нет места¦No space¦Sin espacio¦Kein Platz¦Plus de place
+О системе¦About¦Acerca de¦Info¦À propos
+Пинг-понг¦Pong¦Ping-pong¦Pong¦Ping-pong
+Проводник¦Files¦Explorador¦Explorer¦Explorateur
+Процессор¦Processor¦Procesador¦Prozessor¦Processeur
+Сохранено¦Saved¦Guardado¦Gespeichert¦Enregistré
+Сохранить¦Save¦Guardar¦Speichern¦Enregistrer
+удалено\n¦deleted\n¦eliminado\n¦gelöscht\n¦supprimé\n
+N - заново¦N - restart¦N - reiniciar¦N - neu¦N - rejouer
+Выключение¦Shutdown¦Apagar¦Herunterfahren¦Arrêt
+Команды:\n¦Commands:\n¦Comandos:\n¦Befehle:\n¦Commandes :\n
+Кристаллы:¦Crystals:¦Cristales:¦Kristalle:¦Cristaux :
+Новая игра¦New game¦Nueva partida¦Neues Spiel¦Nouvelle partie
+Оформление¦Appearance¦Apariencia¦Darstellung¦Apparence
+Пока пусто¦Nothing yet¦Aún vacío¦Noch leer¦Encore vide
+Процессор:¦Processor:¦Procesador:¦Prozessor:¦Processeur :
+Развернуть¦Maximize¦Maximizar¦Maximieren¦Agrandir
+Результаты¦Results¦Resultados¦Ergebnisse¦Résultats
+Секундомер¦Stopwatch¦Cronómetro¦Stoppuhr¦Chronomètre
+без пароля¦no password¦sin contraseña¦ohne Passwort¦sans mot de passe
+неизвестно¦unknown¦desconocido¦unbekannt¦inconnu
+приложение¦app¦aplicación¦App¦application
+Ваш ход (X)¦Your move (X)¦Tu turno (X)¦Dein Zug (X)¦Votre tour (X)
+Калькулятор¦Calculator¦Calculadora¦Rechner¦Calculatrice
+Лабиринт 3D¦Maze 3D¦Laberinto 3D¦Labyrinth 3D¦Labyrinthe 3D
+Ода радости¦Ode to Joy¦Oda a la alegría¦Ode an die Freude¦Ode à la joie
+Уведомления¦Notifications¦Notificaciones¦Mitteilungen¦Notifications
+нет места\n¦no space\n¦sin espacio\n¦kein Platz\n¦plus de place\n
+Время работы¦Uptime¦Tiempo activo¦Laufzeit¦Activité
+Вы победили!¦You won!¦¡Ganaste!¦Du hast gewonnen!¦Vous avez gagné !
+Закреплённые¦Pinned¦Fijadas¦Angepinnt¦Épinglées
+Закрыть окно¦Close window¦Cerrar ventana¦Fenster schließen¦Fermer la fenêtre
+Кот разбился¦The cat crashed¦El gato se estrelló¦Die Katze stürzte ab¦Le chat s'est écrasé
+Перезагрузка¦Restart¦Reiniciar¦Neustart¦Redémarrer
+Привет, мир!¦Hello, world!¦¡Hola, mundo!¦Hallo, Welt!¦Bonjour, monde !
+Свернуть все¦Minimize all¦Minimizar todo¦Alle minimieren¦Tout réduire
+Стрелки: ход¦Arrows: move¦Flechas: mover¦Pfeile: Zug¦Flèches : jouer
+Цвет акцента¦Accent color¦Color de acento¦Akzentfarbe¦Couleur d'accent
+Время работы:¦Uptime:¦Tiempo activo:¦Laufzeit:¦Actif :
+  (с паролем)¦  (with password)¦  (con contraseña)¦  (mit Passwort)¦  (avec mot de passe)
+Вы выбрались!¦You escaped!¦¡Escapaste!¦Du bist entkommen!¦Vous êtes sorti !
+Звуки системы¦System sounds¦Sonidos del sistema¦Systemtöne¦Sons du système
+Игра окончена¦Game over¦Fin del juego¦Spiel vorbei¦Partie terminée
+Пробел: сброс¦Space: reset¦Espacio: reiniciar¦Leertaste: Reset¦Espace : réinit.
+администратор¦administrator¦administrador¦Administrator¦administrateur
+тёмная тема\n¦dark theme\n¦tema oscuro\n¦dunkles Design\n¦thème sombre\n
+  (без пароля)¦  (no password)¦  (sin contraseña)¦  (ohne Passwort)¦  (sans mot de passe)
+Акцентный цвет¦Accent color¦Color de acento¦Akzentfarbe¦Couleur d'accent
+Предупреждение¦Warning¦Advertencia¦Warnung¦Avertissement
+Следующее окно¦Next window¦Siguiente ventana¦Nächstes Fenster¦Fenêtre suivante
+обои сменены\n¦wallpaper changed\n¦fondo cambiado\n¦Hintergrund geändert\n¦fond changé\n
+светлая тема\n¦light theme\n¦tema claro\n¦helles Design\n¦thème clair\n
+Диспетчер задач¦Task Manager¦Administrador de tareas¦Task-Manager¦Gestionnaire des tâches
+Запущенные окна¦Open windows¦Ventanas abiertas¦Offene Fenster¦Fenêtres ouvertes
+Крестики-нолики¦Tic-Tac-Toe¦Tres en raya¦Tic-Tac-Toe¦Morpion
+Неверный пароль¦Wrong password¦Contraseña incorrecta¦Falsches Passwort¦Mot de passe incorrect
+Перезагрузка...¦Restarting...¦Reiniciando...¦Neustart...¦Redémarrage...
+Пробел - заново¦Space - restart¦Espacio - reiniciar¦Leertaste - neu¦Espace - rejouer
+Таймер завершён¦Timer finished¦Temporizador terminado¦Timer abgelaufen¦Minuteur terminé
+акцент сменён\n¦accent changed\n¦acento cambiado\n¦Akzent geändert\n¦accent changé\n
+защищён паролем¦password protected¦protegido con contraseña¦passwortgeschützt¦protégé par mot de passe
+пароль удалён\n¦password removed\n¦contraseña eliminada\n¦Passwort entfernt\n¦mot de passe supprimé\n
+notify <текст>\n¦notify <text>\n¦notify <texto>\n¦notify <Text>\n¦notify <texte>\n
+Закрыть все окна¦Close all windows¦Cerrar todas las ventanas¦Alle Fenster schließen¦Fermer toutes les fenêtres
+Спросить Lastep…¦Ask Lastep…¦Pregunta a Lastep…¦Lastep fragen…¦Demander à Lastep…
+Стрелки или WASD¦Arrows or WASD¦Flechas o WASD¦Pfeile oder WASD¦Flèches ou WASD
+пароль изменён\n¦password changed\n¦contraseña cambiada\n¦Passwort geändert\n¦mot de passe modifié\n
+файл не найден\n¦file not found\n¦archivo no encontrado\n¦Datei nicht gefunden\n¦fichier introuvable\n
+Завершение работы¦Shutting down¦Apagando¦Herunterfahren¦Arrêt en cours
+Нет открытых окон¦No open windows¦Sin ventanas abiertas¦Keine offenen Fenster¦Aucune fenêtre ouverte
+Ничего не найдено¦Nothing found¦Sin resultados¦Nichts gefunden¦Aucun résultat
+ОЗУ: неизвестно\n¦RAM: unknown\n¦RAM: desconocida\n¦RAM: unbekannt\n¦RAM : inconnue\n
+Победил компьютер¦Computer wins¦Gana el ordenador¦Computer gewinnt¦L'ordinateur gagne
+Поиск Ctrl+Пробел¦Search Ctrl+Space¦Buscar Ctrl+Espacio¦Suche Strg+Leertaste¦Chercher Ctrl+Espace
+деление на ноль\n¦division by zero\n¦división por cero\n¦Division durch Null\n¦division par zéro\n
+О системе LastepOS¦About LastepOS¦Acerca de LastepOS¦Über LastepOS¦À propos de LastepOS
+  (help - список)\n¦  (help - list)\n¦  (help - lista)\n¦  (help - Liste)\n¦  (help - liste)\n
+N - сыграть ещё раз¦N - play again¦N - jugar otra vez¦N - nochmal spielen¦N - rejouer
+Напишите сообщение…¦Type a message…¦Escribe un mensaje…¦Nachricht eingeben…¦Écrivez un message…
+Раскладка клавиатуры¦Keyboard layout¦Distribución de teclado¦Tastaturlayout¦Disposition du clavier
+Файлы / пользователи¦Files / users¦Archivos / usuarios¦Dateien / Benutzer¦Fichiers / utilisateurs
+Бедрок сломать нельзя¦Bedrock can't be broken¦El lecho no se puede romper¦Grundgestein ist unzerstörbar¦La bedrock est incassable
+Выберите пользователя¦Choose a user¦Elige un usuario¦Benutzer wählen¦Choisissez un utilisateur
+Нет новых уведомлений¦No new notifications¦Sin notificaciones nuevas¦Keine neuen Mitteilungen¦Aucune nouvelle notification
+неизвестная команда: ¦unknown command: ¦comando desconocido: ¦unbekannter Befehl: ¦commande inconnue : 
+нельзя удалить себя\n¦you can't delete yourself\n¦no puedes eliminarte\n¦Selbst löschen nicht möglich\n¦impossible de se supprimer\n
+пользователь создан\n¦user created\n¦usuario creado\n¦Benutzer erstellt\n¦utilisateur créé\n
+такой файл уже есть\n¦file already exists\n¦el archivo ya existe\n¦Datei existiert bereits\n¦le fichier existe déjà\n
+Мышь или W S - ракетка¦Mouse or W S - paddle¦Ratón o W S - pala¦Maus oder W S - Schläger¦Souris ou W S - raquette
+Нужно дерево для досок¦Need wood for planks¦Necesitas madera para tablas¦Holz für Bretter nötig¦Il faut du bois pour planches
+Соберите все кристаллы¦Collect all crystals¦Recoge todos los cristales¦Alle Kristalle sammeln¦Ramassez tous les cristaux
+Нет прав администратора¦No administrator rights¦Sin permisos de administrador¦Keine Administratorrechte¦Pas de droits d'administrateur
+Пробел или клик - взмах¦Space or click - flap¦Espacio o clic - aletear¦Leertaste oder Klick - flattern¦Espace ou clic - voler
+уведомление отправлено\n¦notification sent\n¦notificación enviada\n¦Mitteilung gesendet\n¦notification envoyée\n
+нет такого пользователя\n¦no such user\n¦no existe ese usuario\n¦Benutzer existiert nicht\n¦utilisateur introuvable\n
+Проигрыш. Пробел - заново¦You lost. Space - restart¦Perdiste. Espacio - reiniciar¦Verloren. Leertaste - neu¦Perdu. Espace - rejouer
+настоящий ИИ · через мост¦real AI · via bridge¦IA real · mediante puente¦echte KI · über Bridge¦vraie IA · via le pont
+Enter - далее, Esc - выход¦Enter - next, Esc - exit¦Enter - siguiente, Esc - salir¦Enter - weiter, Esc - Ende¦Entrée - suivant, Échap - quitter
+использование: theme 0-3\n¦usage: theme 0-3\n¦uso: theme 0-3\n¦Verwendung: theme 0-3\n¦usage : theme 0-3\n
+LastepOS 1.0, экран 800x600¦LastepOS 1.0, screen 800x600¦LastepOS 1.0, pantalla 800x600¦LastepOS 1.0, Bildschirm 800x600¦LastepOS 1.0, écran 800x600
+Работает и в свёрнутом окне¦Works in a minimized window too¦Funciona también minimizado¦Läuft auch minimiert¦Fonctionne aussi réduit
+calc: пример  calc (2+3)*4\n¦calc: example  calc (2+3)*4\n¦calc: ejemplo  calc (2+3)*4\n¦calc: Beispiel  calc (2+3)*4\n¦calc : exemple  calc (2+3)*4\n
+Вы победили! Пробел - заново¦You won! Space - restart¦¡Ganaste! Espacio - reiniciar¦Gewonnen! Leertaste - neu¦Gagné ! Espace - rejouer
+Учебная операционная система¦Educational operating system¦Sistema operativo educativo¦Lern-Betriebssystem¦Système d'exploitation éducatif
+нет активного пользователя\n¦no active user\n¦sin usuario activo\n¦kein aktiver Benutzer\n¦aucun utilisateur actif\n
+Введите для поиска приложений¦Type to search apps¦Escribe para buscar apps¦Tippen, um Apps zu suchen¦Tapez pour chercher des apps
+Выход открыт (золотая дверь)!¦Exit open (golden door)!¦¡Salida abierta (puerta dorada)!¦Ausgang offen (goldene Tür)!¦Sortie ouverte (porte dorée) !
+Ядро и оболочка написаны на C¦Kernel and shell written in C¦Núcleo y shell escritos en C¦Kernel und Shell in C geschrieben¦Noyau et interface écrits en C
+использование: touch <файл>\n¦usage: touch <file>\n¦uso: touch <archivo>\n¦Verwendung: touch <Datei>\n¦usage : touch <fichier>\n
+пароль пользователя изменён\n¦user password changed\n¦contraseña de usuario cambiada\n¦Benutzerpasswort geändert\n¦mot de passe de l'utilisateur modifié\n
+такой пользователь уже есть\n¦user already exists\n¦el usuario ya existe\n¦Benutzer existiert bereits\n¦l'utilisateur existe déjà\n
+использование: userdel <имя>\n¦usage: userdel <name>\n¦uso: userdel <nombre>\n¦Verwendung: userdel <Name>\n¦usage : userdel <nom>\n
+нет места в файловой системе\n¦no space in file system\n¦sin espacio en el sistema de archivos\n¦kein Platz im Dateisystem\n¦plus de place dans le système de fichiers\n
+слишком глубокая вложенность\n¦nesting too deep\n¦anidación demasiado profunda\n¦Verschachtelung zu tief\n¦imbrication trop profonde\n
+администратора удалить нельзя\n¦administrator can't be deleted\n¦no se puede eliminar al administrador\n¦Administrator kann nicht gelöscht werden\n¦l'administrateur ne peut pas être supprimé\n
+использование: color <1-9|a-f>\n¦usage: color <1-9|a-f>\n¦uso: color <1-9|a-f>\n¦Verwendung: color <1-9|a-f>\n¦usage : color <1-9|a-f>\n
+  start ai - помощник Lastep AI\n¦  start ai - Lastep AI assistant\n¦  start ai - asistente Lastep AI\n¦  start ai - Assistent Lastep AI\n¦  start ai - assistant Lastep AI\n
+ /\\_/\\\n( o.o )  мяу!\n > ^ <\n¦ /\\_/\\\n( o.o )  meow!\n > ^ <\n¦ /\\_/\\\n( o.o )  ¡miau!\n > ^ <\n¦ /\\_/\\\n( o.o )  miau!\n > ^ <\n¦ /\\_/\\\n( o.o )  miaou !\n > ^ <\n
+Всегда пожалуйста! Спрашивай ещё.¦You're welcome! Ask me more.¦¡De nada! Pregunta lo que quieras.¦Gern geschehen! Frag ruhig weiter.¦Avec plaisir ! Demande encore.
+локальный помощник · режим админа¦local assistant · admin mode¦asistente local · modo admin¦lokaler Assistent · Admin-Modus¦assistant local · mode admin
+26 приложений и помощник Lastep AI¦26 apps and the Lastep AI assistant¦26 apps y el asistente Lastep AI¦26 Apps und der Assistent Lastep AI¦26 applications et l'assistant Lastep AI
+x86, защищённый режим, VBE 800x600¦x86, protected mode, VBE 800x600¦x86, modo protegido, VBE 800x600¦x86, geschützter Modus, VBE 800x600¦x86, mode protégé, VBE 800x600
+Кадров в секунду (последняя минута)¦Frames per second (last minute)¦Cuadros por segundo (último minuto)¦Bilder pro Sekunde (letzte Minute)¦Images par seconde (dernière minute)
+локальный помощник · мост не найден¦local assistant · bridge not found¦asistente local · puente no encontrado¦lokaler Assistent · Bridge nicht gefunden¦assistant local · pont introuvable
+использование: grep <текст> <файл>\n¦usage: grep <text> <file>\n¦uso: grep <texto> <archivo>\n¦Verwendung: grep <Text> <Datei>\n¦usage : grep <texte> <fichier>\n
+нет места (максимум 4 пользователя)\n¦no space (max 4 users)\n¦sin espacio (máx. 4 usuarios)\n¦kein Platz (max. 4 Benutzer)\n¦plus de place (max. 4 utilisateurs)\n
+использование: echo <текст> > <файл>\n¦usage: echo <text> > <file>\n¦uso: echo <texto> > <archivo>\n¦Verwendung: echo <Text> > <Datei>\n¦usage : echo <texte> > <fichier>\n
+использование: sh <файл со скриптом>\n¦usage: sh <script file>\n¦uso: sh <archivo de script>\n¦Verwendung: sh <Skriptdatei>\n¦usage : sh <fichier de script>\n
+неизвестный формат .exe (нужен LEXE)\n¦unknown .exe format (LEXE required)\n¦formato .exe desconocido (se requiere LEXE)\n¦unbekanntes .exe-Format (LEXE nötig)\n¦format .exe inconnu (LEXE requis)\n
+использование: useradd <имя> [пароль]\n¦usage: useradd <name> [password]\n¦uso: useradd <nombre> [contraseña]\n¦Verwendung: useradd <Name> [Passwort]\n¦usage : useradd <nom> [mot de passe]\n
+нет прав: нужен администратор (Lastep)\n¦no rights: administrator (Lastep) required\n¦sin permisos: se requiere administrador (Lastep)\n¦keine Rechte: Administrator (Lastep) nötig\n¦pas de droits : administrateur (Lastep) requis\n
+использование: cp|mv <файл> <новое_имя>\n¦usage: cp|mv <file> <new_name>\n¦uso: cp|mv <archivo> <nuevo_nombre>\n¦Verwendung: cp|mv <Datei> <neuer_Name>\n¦usage : cp|mv <fichier> <nouveau_nom>\n
+Теперь питание компьютера можно отключить.¦It is now safe to turn off your computer.¦Ya puede apagar el equipo.¦Der Computer kann jetzt ausgeschaltet werden.¦Vous pouvez maintenant éteindre l'ordinateur.
+Spotlight: приложение или выражение (2+2*3)¦Spotlight: app or expression (2+2*3)¦Spotlight: app o expresión (2+2*3)¦Spotlight: App oder Ausdruck (2+2*3)¦Spotlight : app ou expression (2+2*3)
+должен остаться хотя бы один пользователь\n¦at least one user must remain\n¦debe quedar al menos un usuario\n¦mindestens ein Benutzer muss bleiben\n¦il doit rester au moins un utilisateur\n
+До встречи! Не забудьте выйти: меню → выход.¦See you! Don't forget to log out: menu → exit.¦¡Hasta luego! No olvides salir: menú → salir.¦Bis bald! Nicht vergessen abzumelden: Menü → Beenden.¦À bientôt ! N'oubliez pas de vous déconnecter : menu → quitter.
+LastepOS 1.0, графическая оболочка, 800x600\n¦LastepOS 1.0, graphical shell, 800x600\n¦LastepOS 1.0, shell gráfico, 800x600\n¦LastepOS 1.0, grafische Oberfläche, 800x600\n¦LastepOS 1.0, interface graphique, 800x600\n
+Клик или пробел - запуск, мышь двигает ракетку¦Click or space - launch, mouse moves paddle¦Clic o espacio - lanzar, el ratón mueve la pala¦Klick oder Leertaste - Start, Maus bewegt Schläger¦Clic ou espace - lancer, la souris bouge la raquette
+запуск программ недоступен на этой платформе\n¦running programs is unavailable on this platform\n¦ejecutar programas no está disponible en esta plataforma\n¦Programmstart auf dieser Plattform nicht verfügbar\n¦l'exécution de programmes n'est pas disponible ici\n
+WASD ходьба, Q/E поворот, ЛКМ ломать, ПКМ ставить¦WASD walk, Q/E turn, LMB break, RMB place¦WASD andar, Q/E girar, clic izq. romper, der. poner¦WASD gehen, Q/E drehen, LMT abbauen, RMT setzen¦WASD marcher, Q/E tourner, clic G casser, D poser
+  mem           - память             ver     - версия\n¦  mem           - memory             ver     - version\n¦  mem           - memoria            ver     - versión\n¦  mem           - Speicher           ver     - Version\n¦  mem           - mémoire            ver     - version\n
+W S вперёд/назад   A D поворот   Q E шаг вбок   N заново¦W S forward/back   A D turn   Q E strafe   N restart¦W S adelante/atrás   A D girar   Q E lateral   N reiniciar¦W S vor/zurück   A D drehen   Q E seitwärts   N neu¦W S avant/arrière   A D tourner   Q E pas latéral   N rejouer
+Отлично, ядро не паникует, память свободна. А у вас как?¦Great, the kernel isn't panicking, memory is free. And you?¦Genial, el núcleo no entra en pánico y hay memoria libre. ¿Y tú?¦Prima, der Kernel gerät nicht in Panik, Speicher ist frei. Und bei dir?¦Super, le noyau ne panique pas, la mémoire est libre. Et vous ?
+  time, date    - время и дата       uptime  - время работы\n¦  time, date    - time and date      uptime  - uptime\n¦  time, date    - hora y fecha       uptime  - tiempo activo\n¦  time, date    - Zeit und Datum     uptime  - Laufzeit\n¦  time, date    - heure et date      uptime  - durée de marche\n
+вы обычный пользователь. Права админа у пользователя Lastep\n¦you are a regular user. Admin rights belong to user Lastep\n¦eres un usuario normal. Los permisos de admin son del usuario Lastep\n¦Sie sind ein normaler Benutzer. Adminrechte hat der Benutzer Lastep\n¦vous êtes un utilisateur normal. Les droits d'admin sont à l'utilisateur Lastep\n
+  help          - эта справка        cls     - очистить экран\n¦  help          - this help          cls     - clear screen\n¦  help          - esta ayuda         cls     - limpiar pantalla\n¦  help          - diese Hilfe        cls     - Bildschirm leeren\n¦  help          - cette aide         cls     - effacer l'écran\n
+LastepOS [версия 1.0]\nВведите help для списка команд.\n\nlastep> ¦LastepOS [version 1.0]\nType help for a list of commands.\n\nlastep> ¦LastepOS [versión 1.0]\nEscribe help para ver los comandos.\n\nlastep> ¦LastepOS [Version 1.0]\nhelp zeigt alle Befehle.\n\nlastep> ¦LastepOS [version 1.0]\nTapez help pour la liste des commandes.\n\nlastep> 
+Звук идёт через PC-динамик; в некоторых эмуляторах он может молчать¦Sound plays through the PC speaker; some emulators may be silent¦El sonido sale por el altavoz del PC; algunos emuladores pueden no emitirlo¦Ton kommt über den PC-Lautsprecher; manche Emulatoren bleiben stumm¦Le son passe par le haut-parleur du PC ; certains émulateurs peuvent être muets
+нет прав: удалять пользователей может только администратор (Lastep)\n¦no rights: only the administrator (Lastep) can delete users\n¦sin permisos: solo el administrador (Lastep) puede eliminar usuarios\n¦keine Rechte: nur der Administrator (Lastep) darf Benutzer löschen\n¦pas de droits : seul l'administrateur (Lastep) peut supprimer des utilisateurs\n
+Клавиши (латиница): A S D F G H J K L ; - белые, W E T Y U O P - чёрные¦Keys (Latin): A S D F G H J K L ; - white, W E T Y U O P - black¦Teclas (latinas): A S D F G H J K L ; - blancas, W E T Y U O P - negras¦Tasten (lateinisch): A S D F G H J K L ; - weiß, W E T Y U O P - schwarz¦Touches (latines) : A S D F G H J K L ; - blanches, W E T Y U O P - noires
+нет прав: создавать пользователей может только администратор (Lastep)\n¦no rights: only the administrator (Lastep) can create users\n¦sin permisos: solo el administrador (Lastep) puede crear usuarios\n¦keine Rechte: nur der Administrator (Lastep) darf Benutzer anlegen\n¦pas de droits : seul l'administrateur (Lastep) peut créer des utilisateurs\n
+Программы .exe запускаются в терминале: hello.exe, primes.exe, dice.exe.¦.exe programs run in the terminal: hello.exe, primes.exe, dice.exe.¦Los programas .exe se ejecutan en el terminal: hello.exe, primes.exe, dice.exe.¦.exe-Programme laufen im Terminal: hello.exe, primes.exe, dice.exe.¦Les programmes .exe se lancent dans le terminal : hello.exe, primes.exe, dice.exe.
+Откройте файл двойным кликом в Проводнике, измените и сохраните (Ctrl+S).\n¦Open a file by double-clicking it in Files, edit and save (Ctrl+S).\n¦Abre un archivo con doble clic en el Explorador, edítalo y guarda (Ctrl+S).\n¦Datei im Explorer doppelklicken, ändern und speichern (Strg+S).\n¦Ouvrez un fichier par double-clic dans l'Explorateur, modifiez et enregistrez (Ctrl+S).\n
+ МБ\n  время работы: ¦ MB\n  uptime: ¦ MB\n  tiempo activo: ¦ MB\n  Laufzeit: ¦ Mo\n  durée de marche : 
+Язык системы¦System language¦Idioma del sistema¦Systemsprache¦Langue du système

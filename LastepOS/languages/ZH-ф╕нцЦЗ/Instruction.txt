@@ -1,0 +1,51 @@
+﻿LASTEP AI - 如何让助手工作（中文）
+===================================
+
+原理：
+VirtualBox 中的系统 -> 虚拟 COM1 -> TCP 127.0.0.1:4555 -> 你电脑上的 bridge.py -> AI
+
+准备
+1. VirtualBox。
+2. Python 3（python.org，安装时勾选 "Add Python to PATH"）。
+3. 选一种 AI：
+   A) Ollama：免费、离线、无需密钥（推荐）；
+   B) API 密钥（DeepSeek、OpenRouter、Groq、Mistral、OpenAI 或 Anthropic）。
+
+第 1 步：虚拟机设置（只需一次）
+1. 新建虚拟机：类型 "Other"，版本 "Other/Unknown"，内存 512 MB，不需要硬盘。
+2. 设置 -> 系统 -> 启动顺序：光驱排第一。
+3. 设置 -> 存储 -> 空光驱 -> 选择 release\LastepOS.iso。
+4. 设置 -> 串口 -> 端口 1：
+   - 启用，
+   - COM1，
+   - 模式 TCP，
+   - 地址 127.0.0.1:4555，
+   - 勾选 "连接到现有管道/套接字"。
+
+第 2A 步：Ollama（无需密钥）
+1. 从 ollama.com 安装 Ollama。
+2. 在 PowerShell 运行：ollama run qwen2.5:3b
+   （首次会下载约 2 GB）。出现提示符后输入 /bye。
+3. 打开 bridge 文件夹，运行 start-ollama.bat。
+   窗口应显示 "模式：AI"。
+
+第 2B 步：API 密钥
+在 PowerShell 中，进入 bridge 文件夹（换成你自己的密钥）：
+   $env:DEEPSEEK_API_KEY="你的密钥"
+   python bridge.py
+支持的变量：DEEPSEEK_API_KEY、OPENROUTER_API_KEY、GROQ_API_KEY、
+MISTRAL_API_KEY、OPENAI_API_KEY、ANTHROPIC_API_KEY。
+重要：切勿泄露或公开密钥（聊天、GitHub 都不行）。
+
+第 3 步：启动（顺序很重要！）
+1. 先启动桥接，并保持窗口打开。
+2. 再启动虚拟机，打开 "Lastep AI" 应用提问。
+如果重启了桥接，也要重启虚拟机（VirtualBox 不会自动重连）。
+
+常见问题
+- "未找到桥接"：桥接晚于虚拟机启动或已关闭，或端口设置错误
+  （检查 TCP、127.0.0.1:4555 以及 "连接到现有"）。
+- 回答很慢：配置低的电脑上 Ollama 可能需要一分钟，系统最多等待 60-90 秒。
+- Ctrl+C 无效：直接关闭 PowerShell 窗口。
+- "未设置 API 密钥"：未设置变量或 Ollama 未运行。
+- 无 AI 的连接测试：start-test.bat（回声机器人）。

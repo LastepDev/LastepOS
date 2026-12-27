@@ -1,0 +1,51 @@
+﻿LASTEP AI - HOW TO MAKE THE ASSISTANT WORK (English)
+=====================================================
+
+How it works:
+OS in VirtualBox -> virtual COM1 -> TCP 127.0.0.1:4555 -> bridge.py on your PC -> AI
+
+REQUIREMENTS
+1. VirtualBox.
+2. Python 3 (python.org; tick "Add Python to PATH" when installing).
+3. An AI of your choice:
+   A) Ollama - free, offline, no keys (recommended);
+   B) an API key (DeepSeek, OpenRouter, Groq, Mistral, OpenAI or Anthropic).
+
+STEP 1. VIRTUAL MACHINE SETUP (once)
+1. Create a VM: Type "Other", Version "Other/Unknown", 512 MB RAM, no hard disk.
+2. Settings -> System -> boot order: Optical first.
+3. Settings -> Storage -> empty optical drive -> choose release\LastepOS.iso.
+4. Settings -> Serial Ports -> Port 1:
+   - enabled,
+   - COM1,
+   - mode TCP,
+   - address 127.0.0.1:4555,
+   - "Connect to existing pipe/socket" CHECKED.
+
+STEP 2A. OLLAMA (no keys)
+1. Install Ollama from ollama.com.
+2. In PowerShell run: ollama run qwen2.5:3b
+   (the first run downloads about 2 GB). At the prompt type /bye.
+3. Open the bridge folder and run start-ollama.bat.
+   The window should say "mode: AI".
+
+STEP 2B. API KEY
+In PowerShell, inside the bridge folder (use your own key):
+   $env:DEEPSEEK_API_KEY="YOUR_KEY"
+   python bridge.py
+Supported variables: DEEPSEEK_API_KEY, OPENROUTER_API_KEY, GROQ_API_KEY,
+MISTRAL_API_KEY, OPENAI_API_KEY, ANTHROPIC_API_KEY.
+IMPORTANT: never share or publish your key (not in chats, not on GitHub).
+
+STEP 3. RUN (ORDER MATTERS!)
+1. Start the bridge first and keep its window open.
+2. Then start the VM, open the "Lastep AI" app and ask something.
+If you restart the bridge, restart the VM too (VirtualBox does not reconnect).
+
+TROUBLESHOOTING
+- "Bridge not found": the bridge started after the VM or was closed, or the port is
+  misconfigured (check TCP, 127.0.0.1:4555 and "Connect to existing" checked).
+- Slow answers: on a weak PC Ollama may take up to a minute; the OS waits 60-90 s.
+- Ctrl+C does not stop the bridge: close the PowerShell window.
+- "No API key": variable not set or Ollama is not running.
+- Link test without AI: start-test.bat (echo bot).
